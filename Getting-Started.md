@@ -1,0 +1,37 @@
+# Getting Started
+
+## Adding a mod
+    !lmod <list> <name> <version> <url> [<comment>]
+
+**Note:** If you're adding a mod without a stable release (only dev versions), add it with a `dev-only` version and then update its dev version, like this:
+
+    !lmod <list> <mod> dev-only <url> [<comment>]
+    !ldev <list> <mod> <version>
+
+After adding the version, you might want to add the author, mod ID and dependencies.
+
+## Updating a mod's version
+    !lmod <list> <mod> <version>
+
+## Updating a mod's dev version
+    !ldev <list> <mod> <version>
+
+## Updating/setting some metadata
+* **Author:** `!lauthor <list> <mod> <author>`
+* **Mod ID:** `!lmodid <list> <mod> <mod_id>`
+* **Comment:** `!lcomment <list> <mod> <comment>`
+* **Repo:** `!lrepo <list> <mod> <repo_url>`
+* **License:** `!llicense <list> <mod> <license>`
+
+The commands to remove said metadata are prefixed with `rm`: `lrmauthor`, `lrmmodid`, `lrmcomment` and so on.
+
+## Dependencies
+
+### Adding
+    !l+dep <list> <mod> <dependency>
+
+### Removing
+    !lrmdep <list> <mod> <dependency>
+
+### Listing
+    !ldeps <list> <mod>
