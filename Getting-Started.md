@@ -18,7 +18,7 @@ After adding the version, you might want to add the author, mod ID and dependenc
 
 ## Updating/setting some metadata
 * **Author:** `!lauthor <list> <mod> <author>`
-* **Mod ID:** `!lmodid <list> <mod> <mod_id>`
+* **Mod ID** (Forge Mod ID): `!lmodid <list> <mod> <mod_id>`
 * **Comment:** `!lcomment <list> <mod> <comment>`
 * **Repo:** `!lrepo <list> <mod> <repo_url>`
 * **License:** `!llicense <list> <mod> <license>`
