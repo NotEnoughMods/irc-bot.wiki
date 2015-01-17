@@ -36,6 +36,8 @@ The commands to remove said metadata are prefixed with `rm`: `lrmauthor`, `lrmmo
 ### Listing
     !ldeps <list> <mod>
 
-***
-
 **Deprecation note:** All "non-l" commands (commands that don't have the `list` parameter) are deprecated and will be removed in the future.
+
+## Getting help
+
+You can use `!help commands` to get a list of commands you have access to and `!help command_name_here` to get help on a specific command.
