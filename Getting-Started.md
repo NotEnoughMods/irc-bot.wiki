@@ -1,5 +1,21 @@
 # Getting Started
 
+## Syntax help
+
+**If you don't know how to interpret the command syntax:**
+
+`<...>` represent a required argument, `[...]` (or `[<...>]`) represent an optional argument.
+
+Those symbols are **not** part of what you have to write. Confused? Here's an example:
+
+**Good:**
+
+`!lmod 1.8 ModName 1.0 http://example.com/ Some comment`
+
+**Bad:**
+
+`!lmod <1.8> <ModName> <1.0> [http://example.com/] [Some comment]` 
+
 ## Adding a mod
     !lmod <list> <name> <version> <url> [<comment>]
 
