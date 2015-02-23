@@ -4,7 +4,7 @@
 
 **If you don't know how to interpret the command syntax:**
 
-`<...>` represent a required argument, `[...]` (or `[<...>]`) represent an optional argument.
+`<...>` represents a required argument, while `[...]` (or `[<...>]`) represents an optional argument.
 
 Those symbols are **not** part of what you have to write. Confused? Here's an example:
 
