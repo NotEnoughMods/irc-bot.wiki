@@ -38,6 +38,7 @@ After adding the version, you might want to add the author, mod ID and dependenc
 * **Comment:** `!lcomment <list> <mod> <comment>`
 * **Repo:** `!lrepo <list> <mod> <repo_url>`
 * **License:** `!llicense <list> <mod> <license>`
+* **Link:** `!llink <list> <modname> <link>`
 
 The commands to remove said metadata are prefixed with `rm`: `lrmauthor`, `lrmmodid`, `lrmcomment` and so on.
 
