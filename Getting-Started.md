@@ -10,18 +10,18 @@ Those symbols are **not** part of what you have to write. Confused? Here's an ex
 
 **Good:**
 
-`!lmod 1.8 ModName 1.0 http://example.com/ Some comment`
+`!lmod 1.8 ModName 1.0 http://example.com/`
 
 **Bad:**
 
-`!lmod <1.8> <ModName> <1.0> [http://example.com/] [Some comment]` 
+`!lmod <1.8> <ModName> <1.0> [http://example.com/]` 
 
 ## Adding a mod
-    !lmod <list> <name> <version> <url> [<comment>]
+    !lmod <list> <name> <version> <url>
 
 **Note:** If you're adding a mod without a stable release (only dev versions), add it with a `dev-only` version and then update its dev version, like this:
 
-    !lmod <list> <mod> dev-only <url> [<comment>]
+    !lmod <list> <mod> dev-only <url>
     !ldev <list> <mod> <version>
 
 After adding the version, you might want to add the author, mod ID and dependencies.
