@@ -1,5 +1,10 @@
 # Getting Started
 
+## Permissions
+To be able to make changes to the database you will need to be voiced in our IRC channel (#NotEnoughMods on Espernet). If you aren't voiced and you want to help out just mention that in the channel and staff or one of our trusted members will voice you.
+
+Commands that only view data do not require any permissions.
+
 ## Syntax help
 
 **If you don't know how to interpret the command syntax:**
