@@ -22,6 +22,9 @@ Those symbols are **not** part of what you have to write. Confused? Here's an ex
 `!lmod <1.8> <ModName> <1.0> [http://example.com/]` 
 
 ## Adding a mod
+
+> If the mod already exists and you're adding it to a different Minecraft version, please use `!clone`.
+
     !lmod <list> <name> <version> <url>
 
 **Note:** If you're adding a mod without a stable release (only dev versions), add it with a `dev-only` version and then update its dev version, like this:
